@@ -3,146 +3,317 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Anniversary my Sharu!</title>
+    <title>Our Love Roadmap | For My Sharu</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="hearts-container"></div>
-    <div class="container">
-        
-        <!-- Page 1 -->
-        <div id="page-1" class="page active">
-            <div class="content">
-                <div class="text-section">
-                    <h1>Happy Anniversary to the love of my life, my Sharu. ❤️</h1>
-                    <button class="next-btn" onclick="nextPage(1)">Next ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="1.jpeg" alt="Place your image 1 here" title="Replace with your image (1.jpeg)">
-                </div>
-            </div>
-        </div>
+    <div class="hearts-container" aria-hidden="true"></div>
 
-        <!-- Page 2 -->
-        <div id="page-2" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>Finding you, earning your love, sharing every precious moment with you, and seeing that beautiful smile light up your face...</h1>
-                    <p>That is, without a doubt, the greatest blessing of my life.</p>
-                    <button class="next-btn" onclick="nextPage(2)">Next ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="2.jpeg" alt="Place your image 2 here" title="Replace with your image (2.jpeg)">
-                </div>
-            </div>
-        </div>
+    <main class="app-shell" id="app-shell">
+        <!-- Home Page: Love Roadmap -->
+        <section id="home-page" class="view active" aria-labelledby="home-heading">
+            <header class="roadmap-header">
+                <span class="roadmap-kicker">For My Forever Person</span>
+                <h1 id="home-heading" tabindex="-1">Our Love Roadmap</h1>
+                <p class="roadmap-subtitle">Follow the path of our favorite milestones together, my Sharu ❤️</p>
+            </header>
 
-        <!-- Page 3 -->
-        <div id="page-3" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>Thank you for choosing me every single day.</h1>
-                    <p>You've brought so much warmth into my world and made my life truly complete with your endless love.</p>
-                    <button class="next-btn" onclick="nextPage(3)">Next ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="3.jpeg" alt="Place your image 3 here" title="Replace with your image (3.jpeg)">
-                </div>
-            </div>
-        </div>
+            <div class="roadmap-canvas">
+                <!-- Decorative winding road SVG (inspired by scenic milestone roadmaps) -->
+                <svg class="roadmap-road-svg" viewBox="0 0 900 580" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                    <path
+                        class="road-outer"
+                        d="M 450 28 C 230 28, 170 95, 225 165 C 285 242, 665 210, 675 335 C 685 450, 450 475, 450 552"
+                    />
+                    <path
+                        class="road-surface"
+                        d="M 450 28 C 230 28, 170 95, 225 165 C 285 242, 665 210, 675 335 C 685 450, 450 475, 450 552"
+                    />
+                    <path
+                        class="road-center-line"
+                        d="M 450 28 C 230 28, 170 95, 225 165 C 285 242, 665 210, 675 335 C 685 450, 450 475, 450 552"
+                    />
+                </svg>
 
-        <!-- Page 4 -->
-        <div id="page-4" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>You are my moon, my brightest star, my entire universe. ✨</h1>
-                    <p>My life, my love, my future wife, my sweet girl, and my cute little baby forever.</p>
-                    <button class="next-btn" onclick="nextPage(4)">Next ➔</button>
+                <div class="roadmap-start-sign" aria-hidden="true">
+                    <span class="sign-post-board">Start of Forever ❤️</span>
                 </div>
-                <div class="image-section">
-                    <img src="4.jpeg" alt="Place your image 4 here" title="Replace with your image (4.jpeg)">
-                </div>
-            </div>
-        </div>
 
-        <!-- Page 5 -->
-        <div id="page-5" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>My everything begins and ends with you.</h1>
-                    <p>You are the first thought in my mind when I wake up and the last before I drift to sleep.</p>
-                    <button class="next-btn" onclick="nextPage(5)">Next ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="5.jpeg" alt="Place your image 5 here" title="Replace with your image (5.jpeg)">
-                </div>
-            </div>
-        </div>
+                <ol class="roadmap-list">
+                    <!-- Milestone 1: 1st Anniversary -->
+                    <li class="roadmap-stop stop-left">
+                        <div class="stop-marker" aria-hidden="true">
+                            <span class="stop-number">01</span>
+                            <span class="stop-icon">💞</span>
+                        </div>
+                        <article class="stop-card">
+                            <div class="stop-meta">
+                                <span class="status-badge status-unlocked">Chapter 1 · Unlocked</span>
+                                <span class="signpost-tag" aria-hidden="true">Stop 1 ➔</span>
+                            </div>
+                            <h2>1st Anniversary</h2>
+                            <p>Every heartfelt note, our promises, and the beautiful moments that brought us here.</p>
+                            <button type="button" class="primary-btn" data-action="open-anniversary">
+                                Open 1st Anniversary ➔
+                            </button>
+                        </article>
+                    </li>
 
-        <!-- Page 6 -->
-        <div id="page-6" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>Today, I make a promise to you...</h1>
-                    <p>I will always love you unconditionally. I will stand by your side through every storm, holding your hand tight, always protecting and caring for you. I will never let you down or break the beautiful promises we share.</p>
-                    <button class="next-btn" onclick="nextPage(6)">Next ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="6.jpeg" alt="Place your image 6 here" title="Replace with your image (6.jpeg)">
-                </div>
-            </div>
-        </div>
+                    <!-- Milestone 2: Sharu's 21st Birthday -->
+                    <li class="roadmap-stop stop-right">
+                        <div class="stop-marker" aria-hidden="true">
+                            <span class="stop-number">02</span>
+                            <span class="stop-icon">🎂</span>
+                        </div>
+                        <article class="stop-card">
+                            <div class="stop-meta">
+                                <span class="status-badge status-unlocked">Chapter 2 · Unlocked</span>
+                                <span class="signpost-tag" aria-hidden="true">Stop 2 ➔</span>
+                            </div>
+                            <h2>Sharu's 21st Birthday</h2>
+                            <p>Birthday wishes, heartfelt love notes, and our favorite memories for your special day.</p>
+                            <button type="button" class="primary-btn" data-action="open-birthday">
+                                Open 21st Birthday ➔
+                            </button>
+                        </article>
+                    </li>
+                </ol>
 
-        <!-- Page 7 -->
-        <div id="page-7" class="page">
-            <div class="content">
-                <div class="text-section">
-                    <h1>I love you more than words could ever express, my darling.</h1>
-                    <p>Happy Anniversary to us, and to a lifetime of beautiful moments ahead. 💞</p>
-                    <button class="next-btn" onclick="nextPage(7)">See Our Moments ➔</button>
-                </div>
-                <div class="image-section">
-                    <img src="7.jpeg" alt="Place your image 7 here" title="Replace with your image (7.jpeg)">
+                <div class="roadmap-end-sign">
+                    <span class="sign-post-board end-board">More beautiful chapters ahead... 💕</span>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Moments Page -->
-        <div id="page-8" class="page moments-page">
-            <h1>Our Beautiful Moments</h1>
-            <div class="moments-grid">
-                <div class="moment-card">
-                    <img src="first_meeting_video_1791124135044.jpg" alt="First Meeting on Video Call">
-                    <p>Seeing you, hearing you for the first time on that video call was something I can never forget. A moment forever etched in my heart.</p>
-                </div>
-                <div class="moment-card">
-                    <img src="birthday_video_1791124150655.jpg" alt="Birthday on Video Call">
-                    <p>Celebrating your birthday on a video call and seeing you truly happy was one of the best moments of my life.</p>
-                </div>
-                <div class="moment-card">
-                    <img src="first_i_love_you_1791121510308.jpg" alt="I Love You">
-                    <p>Hearing 'I love you' from you was the happiest day of my life. It felt like I received something so precious, a love so pure that no one else could ever have.</p>
-                </div>
-                <div class="moment-card">
-                    <img src="every_call_1791121521776.jpg" alt="Every Call">
-                    <p>Altogether, every day, every moment, every call, and every 'I love you' from you becomes incredibly special to me.</p>
-                </div>
-                <div class="moment-card">
-                    <img src="finally_meeting_1791121535461.jpg" alt="Finally Meeting">
-                    <p>But I'm just waiting for the special day when we finally meet. When I can hold your hand, hug you tight, kiss you, and take you far away from every pain.</p>
-                </div>
-                <div class="moment-card">
-                    <img src="funny_family_1791124376910.jpg" alt="Our Future Family">
-                    <p>And I know for sure we'll have the cutest family together... even if it means you're frantically taking care of 5 chaotic babies while I'm just sitting on the couch laughing! 😂❤️</p>
-                </div>
-            </div>
-            <div class="footer">
-                <p>I love you forever, my Sharu! 💕</p>
-            </div>
-        </div>
+        <!-- Chapter 1: 1st Anniversary (All Original Slides & Moments) -->
+        <section id="chapter-anniversary" class="view" aria-label="1st Anniversary Story" hidden>
+            <nav class="chapter-nav" aria-label="1st Anniversary Navigation">
+                <button type="button" class="nav-pill-btn" data-action="go-home">
+                    🏠 Home
+                </button>
+                <span class="chapter-progress" id="anniversary-progress" aria-live="polite">
+                    1st Anniversary · 1 / 8
+                </span>
+                <button type="button" class="nav-pill-btn" id="prev-slide-btn" data-action="prev-page" hidden>
+                    ← Back
+                </button>
+            </nav>
 
-    </div>
+            <div class="container">
+                <!-- Page 1 -->
+                <div id="page-1" class="page active">
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Happy Anniversary to the love of my life, my Sharu. ❤️</h1>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="1">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="1.jpeg" alt="Anniversary memory photo 1">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 2 -->
+                <div id="page-2" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Finding you, earning your love, sharing every precious moment with you, and seeing that beautiful smile light up your face...</h1>
+                            <p>That is, without a doubt, the greatest blessing of my life.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="2">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="2.jpeg" alt="Anniversary memory photo 2" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 3 -->
+                <div id="page-3" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Thank you for choosing me every single day.</h1>
+                            <p>You've brought so much warmth into my world and made my life truly complete with your endless love.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="3">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="3.jpeg" alt="Anniversary memory photo 3" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 4 -->
+                <div id="page-4" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">You are my moon, my brightest star, my entire universe. ✨</h1>
+                            <p>My life, my love, my future wife, my sweet girl, and my cute little baby forever.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="4">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="4.jpeg" alt="Anniversary memory photo 4" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 5 -->
+                <div id="page-5" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">My everything begins and ends with you.</h1>
+                            <p>You are the first thought in my mind when I wake up and the last before I drift to sleep.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="5">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="5.jpeg" alt="Anniversary memory photo 5" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 6 -->
+                <div id="page-6" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Today, I make a promise to you...</h1>
+                            <p>I will always love you unconditionally. I will stand by your side through every storm, holding your hand tight, always protecting and caring for you. I will never let you down or break the beautiful promises we share.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="6">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="6.jpeg" alt="Anniversary memory photo 6" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 7 -->
+                <div id="page-7" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">I love you more than words could ever express, my darling.</h1>
+                            <p>Happy Anniversary to us, and to a lifetime of beautiful moments ahead. 💞</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="7">See Our Moments ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="7.jpeg" alt="Anniversary memory photo 7" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 8: Moments Page -->
+                <div id="page-8" class="page moments-page" hidden>
+                    <h1 tabindex="-1">Our Beautiful Moments</h1>
+                    <div class="moments-grid">
+                        <article class="moment-card">
+                            <img src="first_meeting_video_1791124135044.jpg" alt="First Meeting on Video Call" loading="lazy">
+                            <p>Seeing you, hearing you for the first time on that video call was something I can never forget. A moment forever etched in my heart.</p>
+                        </article>
+                        <article class="moment-card">
+                            <img src="birthday_video_1791124150655.jpg" alt="Birthday on Video Call" loading="lazy">
+                            <p>Celebrating your birthday on a video call and seeing you truly happy was one of the best moments of my life.</p>
+                        </article>
+                        <article class="moment-card">
+                            <img src="first_i_love_you_1791121510308.jpg" alt="First I Love You" loading="lazy">
+                            <p>Hearing 'I love you' from you was the happiest day of my life. It felt like I received something so precious, a love so pure that no one else could ever have.</p>
+                        </article>
+                        <article class="moment-card">
+                            <img src="every_call_1791121521776.jpg" alt="Every Call" loading="lazy">
+                            <p>Altogether, every day, every moment, every call, and every 'I love you' from you becomes incredibly special to me.</p>
+                        </article>
+                        <article class="moment-card">
+                            <img src="finally_meeting_1791121535461.jpg" alt="Finally Meeting" loading="lazy">
+                            <p>But I'm just waiting for the special day when we finally meet. When I can hold your hand, hug you tight, kiss you, and take you far away from every pain.</p>
+                        </article>
+                        <article class="moment-card">
+                            <img src="funny_family_1791124376910.jpg" alt="Our Future Family" loading="lazy">
+                            <p>And I know for sure we'll have the cutest family together... even if it means you're frantically taking care of 5 chaotic babies while I'm just sitting on the couch laughing! 😂❤️</p>
+                        </article>
+                    </div>
+                    <footer class="footer">
+                        <p>I love you forever, my Sharu! 💕</p>
+                        <div class="footer-actions">
+                            <button type="button" class="primary-btn" data-action="go-home">
+                                🏠 Back to Home
+                            </button>
+                            <button type="button" class="secondary-btn" data-action="replay-chapter">
+                                ↺ Replay Story
+                            </button>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 2: Sharu's 21st Birthday -->
+        <section id="chapter-birthday" class="view" aria-label="Sharu's 21st Birthday Story" hidden>
+            <nav class="chapter-nav" aria-label="21st Birthday Navigation">
+                <button type="button" class="nav-pill-btn" data-action="go-home">
+                    🏠 Home
+                </button>
+                <span class="chapter-progress" id="birthday-progress" aria-live="polite">
+                    Sharu's 21st Birthday · 1 / 3
+                </span>
+                <button type="button" class="nav-pill-btn" id="birthday-prev-btn" data-action="prev-page" hidden>
+                    ← Back
+                </button>
+            </nav>
+
+            <div class="container">
+                <!-- Birthday Slide 1 -->
+                <div id="birthday-page-1" class="page active">
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Happy Birthday my darling Shaheen❤️, my Sharu, my love, my cute little princess 💓.</h1>
+                            <p>Your birthday reminds me that I have someone whom I love the most, whose presence matters most to me🥰. Having you in my life and in my heart is the best thing that has happened in my life💗🤞🤗.</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="1">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="birthday-1.png" alt="Birthday video call memory with Sharu">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Birthday Slide 2 -->
+                <div id="birthday-page-2" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Happy Birthday to my happy place and my whole heart. 💖🎂</h1>
+                            <p>You are truly one in a billion, my Sharu—my safe haven, my sweetest smile, and my forever favorite person in this whole world. ✨🥰💞</p>
+                            <button type="button" class="next-btn" data-action="next-page" data-current="2">Next ➔</button>
+                        </div>
+                        <div class="image-section">
+                            <img src="birthday-2.jpg" alt="Sharu smiling outdoors in a floral dress" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Birthday Slide 3 -->
+                <div id="birthday-page-3" class="page" hidden>
+                    <div class="content">
+                        <div class="text-section">
+                            <h1 tabindex="-1">Every moment captured with you is pure magic. 🎥💖</h1>
+                            <p>Watching you smile like this makes my heart so full, my Sharu. Happy 21st Birthday, my love—I could watch you shine forever! ✨🎂💞</p>
+                            <div class="slide-actions">
+                                <button type="button" class="primary-btn" data-action="go-home">🏠 Back to Home</button>
+                                <button type="button" class="secondary-btn" data-action="replay-chapter">↺ Replay Birthday</button>
+                            </div>
+                        </div>
+                        <div class="image-section">
+                            <video controls playsinline preload="metadata" width="478" height="850" aria-label="Birthday video memory for Sharu">
+                                <source src="birthday-3.mp4" type="video/mp4">
+                                Your browser does not support HTML video playback.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button type="button" class="hearts-toggle-btn" id="hearts-toggle">
+        Pause Hearts
+    </button>
+
     <script src="script.js"></script>
 </body>
 </html>
